@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<div class="background-overlay"></div>
+
+<div class="container">
+    <div class="header">
+        <h2>Get in Touch</h2>
+        <p>We'd love to hear from you!</p>
+    </div>
+
+    <form id="contactForm" novalidate>
+        
+        <div class="input-group">
+            <label for="name">Full Name</label>
+            <div class="input-wrapper">
+                <i class="fas fa-user input-icon"></i>
+                <input type="text" id="name" placeholder="Ex. John Doe">
+                <i class="fas fa-check-circle success-icon"></i>
+                <i class="fas fa-exclamation-circle error-icon"></i>
+            </div>
+            <small class="error-msg" id="nameError">Name is required</small>
+        </div>
+
+        <div class="input-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrapper">
+                <i class="fas fa-envelope input-icon"></i>
+                <input type="email" id="email" placeholder="Ex. john@example.com">
+                <i class="fas fa-check-circle success-icon"></i>
+                <i class="fas fa-exclamation-circle error-icon"></i>
+            </div>
+            <small class="error-msg" id="emailError">Valid email is required</small>
+        </div>
+
+        <button type="submit" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <i class="fas fa-paper-plane btn-icon"></i>
+            <div class="spinner"></div> </button>
+    </form>
+</div>
+
+<div id="toastBox"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
